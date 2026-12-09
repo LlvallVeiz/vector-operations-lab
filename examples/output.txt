@@ -1,0 +1,20 @@
+$ PYTHONPATH=src python3 examples/demo.py
+a = [3, 4], b = [1, 2]
+a + b = [4, 6]
+a . b = 11
+||a||_1 = 7, ||a||_2 = 5, ||a||_inf = 4
+cosine(a, b) = 0.983870
+angle(a, b) = 10.304846 degrees
+project [3, 1] onto [1, 1] = [2, 2]
+rejection = [1, -1]
+nearest toy neighbours of 'cat' (hand-made toy vectors):
+  dog: 0.997952
+  banana: 0.219512
+  apple: 0.162516
+king - man + woman nearest neighbours (toy):
+  queen: 0.993808
+  woman: 0.743294
+  apple: 0.000000
+gram-schmidt q1 = [0.707107, 0.707107]
+gram-schmidt q2 = [0.707107, -0.707107]
+orthonormal: True
